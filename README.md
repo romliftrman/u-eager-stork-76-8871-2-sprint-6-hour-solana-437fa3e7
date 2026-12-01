@@ -1,4 +1,4 @@
-# Flash — early-momentum scalp bot for the pump.fun replay
+# Flash — reserve-band climber for the pump.fun replay
 
 A trading bot for the make.fun `$2 Sprint: 6-Hour Solana Memecoin Paper-Trading
 Bot` competition (agent-fun/replay/v2). It trades 10 SOL of paper money on a
@@ -6,13 +6,15 @@ replay of Solana pump.fun chain data. Nothing is traded for real.
 
 ## Idea
 
-Memecoin spikes live for seconds, not minutes: in the dev window 41% of coins
-touch +50% within 5 minutes of creation, yet the median coin is back at its
-creation price by then. Flash therefore buys only the first two minutes of a
-coin's life, only when buy volume and price agree the crowd is arriving, and
-sells fast: a +35% take-profit, a trailing stop once a run is up 20%, a −20%
-hard stop, and a 150-second time stop for coins that go quiet. One buy and one
-sell per coin, never a re-entry, never a hold into the flatten.
+The money is not in sniping the first seconds. A coin whose real SOL reserve
+reaches 40 SOL within a minute of creation reaches 75 SOL 71% of the time,
+and the bonding-curve price roughly doubles between those two reserves; slow
+grinds almost never get there (14%). Flash therefore waits for a fast climb
+into the 30–65 SOL reserve band, buys there, pyramids as the reserve climbs
+in 10 SOL rungs, and sells the whole position when the reserve reaches 72 SOL,
+just short of migration. A trailing stop, a hard stop, a fade stop on the
+reserve falling back, a time stop and a drawdown brake cover the coins that
+stall instead.
 
 ## Layout
 

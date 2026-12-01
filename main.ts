@@ -1,4 +1,4 @@
-// Flash: an early-momentum scalp bot for the pump.fun replay (agent-fun/replay/v2).
+// Flash: a reserve-band climber for the pump.fun replay (agent-fun/replay/v2).
 //
 // The grader runs `node /bot/main.ts` with this directory mounted at /bot. The
 // strategy lives in strategy.ts; the wire shim is the kit's sdk/ts/makefun-bot.ts,
